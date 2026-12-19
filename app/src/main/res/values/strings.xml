@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Personal Hub Blocker</string>
+    <string name="service_desc">Blocks social media apps and Reels/Shorts (except LinkedIn &amp; Reddit) in both apps and Chrome with a 2-hour cooldown.</string>
+</resources>
